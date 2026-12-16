@@ -75,22 +75,13 @@ dd{font-weight:600;text-align:right}.facts dd{font-weight:400;text-align:left}
 .allies li{background:#fff;padding:28px 24px;min-height:140px}
 .allies li:first-child{grid-column:span 4;background:var(--navy);color:#fff}
 .allies strong{display:block;font:700 19px var(--display);letter-spacing:.03em;margin-bottom:8px}
-#proyectos section{padding-bottom:10px}
-.mapgrid{display:grid;grid-template-columns:2.4fr 1fr;gap:32px;align-items:start}
-.mapbox{background:var(--tint);border:1px solid var(--rule)}.mapbox svg{display:block;width:100%;height:auto}
-.land{fill:#fff;stroke:#B7C8D9;stroke-width:1}.land.car{fill:#C9D8E8;cursor:pointer}.land.car.sel{fill:var(--green)}
-.pin{fill:#fff;stroke:var(--navy);stroke-width:2.5;cursor:pointer}.pin.sel{fill:var(--navy);stroke:#fff}
-aside h3{margin-bottom:12px}aside p{margin:18px 0 22px;color:var(--mute);font-size:16px;min-height:3em}
-.clist{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
-.clist button{font:600 14px var(--body);padding:7px 12px;background:#fff;border:1px solid var(--rule);color:var(--ink);cursor:pointer}
-.clist button.sel{background:var(--navy);border-color:var(--navy);color:#fff}
 .contact{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:center;padding-bottom:clamp(64px,8vw,100px)}
 .contact p{margin:16px 0 28px}
 address{font-style:normal;display:flex;flex-direction:column;gap:4px;border-left:4px solid var(--green);padding-left:32px}
 address img{width:280px;margin-bottom:18px}
 footer{padding:24px var(--pad);background:var(--deep);color:#C5D3E5;font-size:14px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media(max-width:860px){header{position:static;gap:14px}.logo img{height:62px}nav{order:3;width:100%;gap:18px}
-.intro,.lead,.kit,.mapgrid,.contact,.facts{grid-template-columns:1fr}.facts div{border-left:0;border-top:1px solid var(--rule)}
+.intro,.lead,.kit,.contact,.facts{grid-template-columns:1fr}.facts div{border-left:0;border-top:1px solid var(--rule)}
 .stages li{grid-template-columns:1fr;gap:6px}.allies{grid-template-columns:1fr}.allies li:first-child{grid-column:auto}}
 .btn,.mail{border-radius:999px}
 .desmi .lead{align-items:center}.desmi h2 img{height:auto;width:220px}
